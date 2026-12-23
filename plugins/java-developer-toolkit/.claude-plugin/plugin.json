@@ -1,0 +1,9 @@
+{
+  "name": "java-developer-toolkit",
+  "version": "1.0.0",
+  "description": "Reusable Java 25, Spring Boot, Spring Data JPA, MySQL, testing, code review, migration, and debugging skills.",
+  "author": {
+    "name": "Java Developer Skills Contributors"
+  },
+  "license": "JG"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "java-dev-marketplace",
+  "owner": {
+    "name": "Java Developer Skills Contributors"
+  },
+  "metadata": {
+    "description": "Community-maintained Claude Code plugins for Java and Spring developers"
+  },
+  "plugins": [
+    {
+      "name": "java-developer-toolkit",
+      "source": "./plugins/java-developer-toolkit",
+      "description": "Seven reusable Skills for Spring Boot, JPA, MySQL, testing, code review, migrations, and debugging",
+      "version": "1.0.0"
+    }
+  ]
+}
