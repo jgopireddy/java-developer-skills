@@ -12,6 +12,18 @@
       "source": "./plugins/java-developer-toolkit",
       "description": "Seven reusable Skills for Spring Boot, JPA, MySQL, testing, code review, migrations, and debugging",
       "version": "1.0.0"
+    },
+    {
+      "name": "angular-developer-toolkit",
+      "source": "./plugins/angular-developer-toolkit",
+      "description": "Eight modern Angular skills for feature development, code review, testing, routing, forms, state management, API integration, and performance",
+      "version": "1.0.0"
+    },
+    {
+      "name": "ai-development-toolkit",
+      "source": "./plugins/ai-development-toolkit",
+      "description": "Twelve practical AI engineering skills covering LLMs, RAG, agents, MCP, evaluation, security, vector databases, orchestration, observability, and deployment",
+      "version": "1.0.0"
     }
   ]
 }

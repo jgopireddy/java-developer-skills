@@ -1,0 +1,9 @@
+{
+  "name": "angular-developer-toolkit",
+  "version": "1.0.0",
+  "description": "Modern Angular development skills for feature delivery, code review, testing, routing, forms, state management, API integration, and performance.",
+  "author": {
+    "name": "Angular Developer Skills Contributors"
+  },
+  "license": "JG"
+}
